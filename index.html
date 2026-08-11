@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Assistant Messaging Service</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+         max-width: 700px; margin: 0 auto; padding: 40px 24px; line-height: 1.65; color: #1a1a1a; }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; }
+  a { color: #0b5fff; }
+  .muted { color: #666; font-size: 0.95rem; }
+  nav { margin-top: 2.5em; padding-top: 1.5em; border-top: 1px solid #e5e5e5; }
+  .flow { background: #f6f8fa; border: 1px solid #e5e5e5; border-radius: 8px;
+          padding: 4px 20px 16px; margin: 1em 0; }
+  .flow .step { margin: 1.2em 0 0; }
+  .flow .who { font-weight: 600; font-size: 0.9rem; color: #444;
+               text-transform: uppercase; letter-spacing: 0.03em; }
+  .flow .msg { background: #fff; border: 1px solid #dcdcdc; border-radius: 6px;
+               padding: 10px 14px; margin-top: 6px; font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<h1>Personal Assistant Messaging Service</h1>
+<p class="muted">Operated by Paul Foley</p>
+
+<p>This is a small, private messaging service operated by an individual. An automated
+personal assistant application sends and receives SMS text messages with a limited,
+fixed list of the operator's personal contacts.</p>
+
+<h2>What messages are sent</h2>
+<p>Messages include appointment and event reminders, scheduling coordination, and
+replies to messages sent inbound to the service by recipients.</p>
+
+<h2>Who receives messages</h2>
+<p>Only a small, closed list of the operator's personal contacts. Each person gave
+direct verbal permission to the operator before being added. No phone numbers are
+purchased, rented, scraped, or added without direct permission. This service is not
+used for marketing, promotions, or solicitation of any kind.</p>
+
+<h2>How to opt in</h2>
+<p>Recipients opt in by texting the keyword <strong>START</strong> to the service's phone
+number. A double opt-in confirmation is required: no messages are sent until the
+recipient replies <strong>Y</strong> to confirm. The complete opt-in flow is shown below.</p>
+
+<div class="flow">
+  <div class="step">
+    <div class="who">Recipient texts</div>
+    <div class="msg">START</div>
+  </div>
+  <div class="step">
+    <div class="who">Service replies</div>
+    <div class="msg">Welcome to Paul's personal assistant! You'll receive reminders and
+    scheduling messages, typically fewer than 10 msgs/month. Msg &amp; data rates may
+    apply. Reply HELP for help, STOP to opt out. Terms:
+    foleydig.github.io/sms-policy/terms.html Privacy:
+    foleydig.github.io/sms-policy/privacy.html Reply Y to confirm.</div>
+  </div>
+  <div class="step">
+    <div class="who">Recipient texts</div>
+    <div class="msg">Y</div>
+  </div>
+  <div class="step">
+    <div class="who">Service confirms</div>
+    <div class="msg">You're all set. You'll start receiving messages from Paul's
+    assistant. Reply HELP for help, STOP to opt out.</div>
+  </div>
+</div>
+
+<p>The service's phone number is shared only by the operator, directly and privately,
+with his own personal contacts. It is not advertised or published anywhere.</p>
+
+<h2>Message frequency</h2>
+<p>Message frequency varies and is typically fewer than 10 messages per recipient per month.</p>
+
+<h2>Costs</h2>
+<p>Message and data rates may apply.</p>
+
+<h2>Opting out and getting help</h2>
+<p>Reply <strong>STOP</strong> to any message to stop receiving messages at any time.
+Reply <strong>HELP</strong> for assistance. You may also ask the operator directly to
+be removed.</p>
+
+<h2>Contact</h2>
+<p>Questions about this service may be directed to
+<a href="mailto:paulfoley@mac.com">paulfoley@mac.com</a>.</p>
+
+<nav>
+  <a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
+  <a href="./terms.html">Terms and Conditions</a>
+</nav>
+
+</body>
+</html>
